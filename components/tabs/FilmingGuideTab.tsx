@@ -9,18 +9,21 @@ import {
   Music,
   Sparkles,
 } from "lucide-react";
+import ShortformPreviewPlayer from "@/components/ShortformPreviewPlayer";
 import { TIMELINE_PLACEHOLDERS } from "@/data/mockData";
-import { AlertNotificationItem } from "@/types/marketing";
+import { AlertNotificationItem, StoreProfile } from "@/types/marketing";
 
 interface FilmingGuideTabProps {
   notifications: AlertNotificationItem[];
   selectedPrescriptionId: string | null;
+  storeProfile: StoreProfile;
   onSelectPrescription: (id: string) => void;
 }
 
 export default function FilmingGuideTab({
   notifications,
   selectedPrescriptionId,
+  storeProfile,
   onSelectPrescription,
 }: FilmingGuideTabProps) {
   const activeNotification =
@@ -73,6 +76,12 @@ export default function FilmingGuideTab({
           </div>
         </div>
       )}
+
+      {/* 15-Second Shortform Preview Player (9:16 Reels Style) */}
+      <ShortformPreviewPlayer
+        activeNotification={activeNotification}
+        storeProfile={storeProfile}
+      />
 
       {/* Header Summary Card */}
       <div className="rounded-2xl bg-gradient-to-br from-indigo-600 to-slate-900 p-4 text-white shadow-sm">

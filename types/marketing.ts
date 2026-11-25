@@ -82,8 +82,11 @@ export interface AlertNotificationItem {
   createdAtLabel: string;
   storeName: string;
   storeCategory: string;
+  storeLocation: string;
+  storeMainMenu: string;
   trendNumberLabel: string;
   trendTitle: string;
+  trendHashtags: string[];
   source: "gemini" | "fallback";
   modelName?: string;
   errorReason?: string;

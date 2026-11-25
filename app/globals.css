@@ -60,3 +60,86 @@
 .animate-toast-pop-up {
   animation: toastPopUp 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+@keyframes sceneZoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translateY(8px);
+  }
+  18% {
+    opacity: 1;
+    transform: scale(1.02) translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.07) translateY(-2px);
+  }
+}
+
+@keyframes scenePan {
+  0% {
+    opacity: 0;
+    transform: translateX(-14px) scale(0.98);
+  }
+  16% {
+    opacity: 1;
+    transform: translateX(-4px) scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(10px) scale(1.03);
+  }
+}
+
+@keyframes scenePopCta {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.92);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes eqBounce {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-scene-zoom-in {
+  animation: sceneZoomIn 4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scene-pan {
+  animation: scenePan 6s ease-out forwards;
+}
+
+.animate-scene-pop-cta {
+  animation: scenePopCta 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-eq-1 {
+  animation: eqBounce 0.75s ease-in-out infinite;
+}
+
+.animate-eq-2 {
+  animation: eqBounce 0.55s ease-in-out 0.15s infinite;
+}
+
+.animate-eq-3 {
+  animation: eqBounce 0.85s ease-in-out 0.3s infinite;
+}
+
+.animate-eq-4 {
+  animation: eqBounce 0.65s ease-in-out 0.1s infinite;
+}

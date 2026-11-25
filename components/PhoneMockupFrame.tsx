@@ -193,6 +193,7 @@ export default function PhoneMockupFrame({
             <FilmingGuideTab
               notifications={notifications}
               selectedPrescriptionId={selectedPrescriptionId}
+              storeProfile={storeProfile}
               onSelectPrescription={onSelectPrescription}
             />
           )}
